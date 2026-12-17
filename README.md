@@ -1,4 +1,4 @@
-## Hoi, ik ben 104316
+## Hoi, ik ben Floris
 
 Student Creative Software Developer (jaar 2) aan het Grafisch Lyceum Rotterdam.
 Ik bouw vooral back-end: servers, tools en bots. Ik zoek een stage als back-end developer.
